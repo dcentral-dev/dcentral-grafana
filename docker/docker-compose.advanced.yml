@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  dcentral-grafana:
+    build: ..
+    image: dcentral-grafana:latest
+    container_name: dcentral-grafana-advanced
+    ports:
+      - "8080:8080"
+    environment:
+      - LOG_LEVEL=info
+    # Add lab-specific configuration
